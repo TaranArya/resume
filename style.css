@@ -1,0 +1,29 @@
+body {
+    background-color: #ba1b1b;
+    font-family: Arial, sans-serif;
+}
+
+.resume {
+    width: 700px;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+}
+
+.header img {
+    border: 2px solid black;
+    margin-right: 20px;
+}
+
+.details h1 {
+    margin: 0;
+}
+
+h2 {
+    border-bottom: 1px solid black;
+}
